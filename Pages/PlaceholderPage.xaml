@@ -1,0 +1,16 @@
+<Page x:Class="NovaStrap.Pages.PlaceholderPage"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Background="Transparent" Foreground="#F3F1F5">
+ <Grid TextElement.Foreground="#F3F1F5">
+  <StackPanel Margin="4,10,10,0">
+   <TextBlock x:Name="PageTitle" FontSize="28" FontWeight="Bold"/>
+   <TextBlock x:Name="PageDescription" Foreground="#C2C0C7" FontSize="13" Margin="0,5,0,18"/>
+   <Border Background="#191A1E" CornerRadius="7" Padding="20">
+    <StackPanel>
+     <TextBlock x:Name="InfoText" Text="This section is planned for implementation." Foreground="#D5D2DA" FontSize="13" TextWrapping="Wrap"/>
+     <TextBlock Text="NovaStrap v0.2.0" Foreground="#85838B" FontSize="10" Margin="0,12,0,0"/>
+    </StackPanel>
+   </Border>
+  </StackPanel>
+ </Grid>
+</Page>
