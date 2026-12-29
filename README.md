@@ -1,18 +1,18 @@
-# NovaStrap v0.8.1 — N branding fix
+## NovaStrap 1.1.0
 
-The previous placeholder icon was a stylized angular mark that could read as a V at small sizes.
-This update replaces it with a clearly recognizable geometric **N** and uses the same icon for:
-- the Windows application executable;
-- the Inno Setup installer;
-- the installed app shortcut (through the app executable icon).
+A new update for NovaStrap!
 
-## Rebuild
-From the project root:
-```powershell
-dotnet publish .\NovaStrap.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -o .\publish
-```
-Then compile the installer:
-```powershell
-& "$env:ProgramFiles\Inno Setup 7\ISCC.exe" ".\Installer\NovaStrap.iss"
-```
-The setup output is written to `artifacts`.
+### What's New
+- Updated launcher interface.
+- Added Deployment, Appearance, Browser, Shortcuts, Global, Mods and News pages.
+- Added FastFlag Settings.
+- Improved FastFlag Editor.
+- Added Roblox installation path configuration.
+- Added Roblox process priority settings.
+- Improved settings saving and launcher navigation.
+- Updated project structure.
+
+### Notes
+Some integrations and advanced features are not implemented yet.
+
+Thank you for using NovaStrap!
